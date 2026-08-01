@@ -23,25 +23,6 @@ export const NAV_LINKS = [
   ];
 
 export const CLASSES = [
-    
-    {
-        year: 2026,
-        month: 'June',
-        classDays: '4 - 7',
-        lakeDays: '13, 14'
-    },
-    {
-        year: 2026,
-        month: 'July',
-        classDays: '9 - 12',
-        lakeDays: '18, 19'
-    },
-    {
-        year: 2026,
-        month: 'July',
-        classDays: '23 - 26',
-        lakeDays: 'Aug. 1, 2'
-    },
     {
         year: 2026,
         month: 'August',
@@ -57,8 +38,20 @@ export const CLASSES = [
     {
         year: 2026,
         month: 'October',
-        classDays: '1 - 4',
-        lakeDays: '10, 11'
+        classDays: '8 - 11',
+        lakeDays: '24, 2'
+    },
+    {
+        year: 2026,
+        month: 'November',
+        classDays: '5 - 8',
+        lakeDays: 'by referral'
+    },
+    {
+        year: 2026,
+        month: 'December',
+        classDays: '3 - 6',
+        lakeDays: 'by referral'
     }
 ];
 
