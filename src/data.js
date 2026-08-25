@@ -38,8 +38,8 @@ export const CLASSES = [
     {
         year: 2026,
         month: 'October',
-        classDays: '8 - 11',
-        lakeDays: '24, 2'
+        classDays: '1 - 4',
+        lakeDays: '10, 11'
     },
     {
         year: 2026,
