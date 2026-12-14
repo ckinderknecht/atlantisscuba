@@ -9,9 +9,15 @@ export default function Classes () {
                 <h2>Upcoming Classes</h2>
                 <div className="head-line centerHL"></div>
                 <div className="openWater">
-                    <p className="headlineDescription">We use the PADI Open Water Manual; it’s yours to keep! The eLearning is also available at extra cost if you absolutely do not learn well reading, but reading the manual is generally superior, we have found. We also supply a loaner DVD to supplement “visual learning” the manual. Additionally, hands on the gear time is offered and recommended prior to starting the course.
+                <p className="headlineDescription">
+                    We teach SSI! The most modern digitally streamlined, and fastest growing world wide recognized training agency on the planet! The digital open water manual is included with your course fee and yours to keep. You can even preview it for free at <a href="https://www.divessi.com/en/elearning" target="_blank">divessi.com</a> under "open water"
+                    <br /> <br />
+                    After your digital studies at home, we start with "hands on the gear" dry land training on the evening of the first day of instruction. This 3 hour session will refine your academic knowledge to DFW style diving (think Cozumel, Cayman, Hawaii, Virgin Islands, Tahiti, etc... AND local lake diving in the summer if you like!)
+                </p>
+
+                    {/* <p className="headlineDescription">We use the PADI Open Water Manual; it's yours to keep! The eLearning is also available at extra cost if you absolutely do not learn well reading, but reading the manual is generally superior, we have found. We also supply a loaner DVD to supplement “visual learning” the manual. Additionally, hands on the gear time is offered and recommended prior to starting the course.
         <br /> <br />
-For the Open Water portion, we’re not married to a single locale….we do what is best for our students! Depending on the time of year, this could be Clear Springs Scuba Park, Athens Scuba Park, Lake Murray or abroad by referral.</p>
+For the Open Water portion, we're not married to a single locale….we do what is best for our students! Depending on the time of year, this could be Clear Springs Scuba Park, Athens Scuba Park, Lake Murray or abroad by referral.</p> */}
                     <Prices />
                     <p className="belowPriceText">Remember! If you need personal gear, and most of you do, you get $50 back from the course fee that you may apply to the purchase of that equipment! It's a win win, you get great gear and a well paced class at a great price.</p>
                     <p className="motto">Our motto is “Make it safe, and make it fun. In that order!”</p>
@@ -33,23 +39,48 @@ For the Open Water portion, we’re not married to a single locale….we do what
                 <p className="headlineDescription">PADI NITROX Certification, PADI Rescue, useful PADI Specialties such as Navigation, Equipment, Digital U/W Photo, Peak Performance Buoyancy, as well as PADI Divemaster.</p>
                 <div className="classContainer">
                     
+                   
                     <div className="aowCards">
                         <span className="aowTitle">Advanced<br/>Open Water</span>
                         <div className="details">
-                            <span className="year">2026</span>
+                            <span className="year">2027</span>
                             <span className="month">June</span>
                             
                             <span className="local">Class/Pool</span>
-                            <span className="dates">10</span>
+                            <span className="dates">9</span>
                             <span className="local">Check out</span>
-                            <span className="dates">13, 14</span>
+                            <span className="dates">12, 13</span>
                         </div>
                     </div>
                     <div className="aowCards">
                         <span className="aowTitle">Advanced<br/>Open Water</span>
                         <div className="details">
-                            <span className="year">2026</span>
+                            <span className="year">2027</span>
                             <span className="month">July</span>
+                            
+                            <span className="local">Class/Pool</span>
+                            <span className="dates">21</span>
+                            <span className="local">Check out</span>
+                            <span className="dates">24, 25</span>
+                        </div>
+                    </div>
+                    <div className="aowCards">
+                        <span className="aowTitle">Advanced<br/>Open Water</span>
+                        <div className="details">
+                            <span className="year">2027</span>
+                            <span className="month">August</span>
+                            
+                            <span className="local">Class/Pool</span>
+                            <span className="dates">18</span>
+                            <span className="local">Check out</span>
+                            <span className="dates">21, 22</span>
+                        </div>
+                    </div>
+                   <div className="aowCards">
+                        <span className="aowTitle">Advanced<br/>Open Water</span>
+                        <div className="details">
+                            <span className="year">2027</span>
+                            <span className="month">September</span>
                             
                             <span className="local">Class/Pool</span>
                             <span className="dates">15</span>
@@ -60,41 +91,17 @@ For the Open Water portion, we’re not married to a single locale….we do what
                     <div className="aowCards">
                         <span className="aowTitle">Advanced<br/>Open Water</span>
                         <div className="details">
-                            <span className="year">2026</span>
-                            <span className="month">August</span>
-                            
-                            <span className="local">Class/Pool</span>
-                            <span className="dates">19</span>
-                            <span className="local">Check out</span>
-                            <span className="dates">22, 23</span>
-                        </div>
-                    </div>
-                    <div className="aowCards">
-                        <span className="aowTitle">Advanced<br/>Open Water</span>
-                        <div className="details">
-                            <span className="year">2026</span>
-                            <span className="month">September</span>
-                            
-                            <span className="local">Class/Pool</span>
-                            <span className="dates">23</span>
-                            <span className="local">Check out</span>
-                            <span className="dates">26, 27</span>
-                        </div>
-                    </div>
-                    <div className="aowCards">
-                        <span className="aowTitle">Advanced<br/>Open Water</span>
-                        <div className="details">
-                            <span className="year">2026</span>
+                            <span className="year">2027</span>
                             <span className="month">October</span>
                             
                             <span className="local">Class/Pool</span>
-                            <span className="dates">7</span>
+                            <span className="dates">20</span>
                             <span className="local">Check out</span>
-                            <span className="dates">10, 11</span>
+                            <span className="dates">23, 24</span>
                         </div>
                     </div>
-                    <div className="aowCards">
-                        <span className="aowTitle">PADI<br />
+                   <div className="aowCards">
+                        <span className="aowTitle">SSI<br />
                                 NITROX</span>
                         <div className="details">
                             {/* <span className="year">2024</span> */}
@@ -103,39 +110,6 @@ For the Open Water portion, we’re not married to a single locale….we do what
 
                         </div>
                     </div>
-                    <div className="aowCards">
-                        <span className="aowTitle">PADI<br/>Rescue<br/></span>
-                        <div className="details">
-                            <span className="year">2026</span>
-                            <span className="month">September</span>
-                            
-                            <span className="local">Class/Pool</span>
-                            <span className="dates">Sep 29, Oct 4</span>
-                            <span className="local">Check out</span>
-                            <span className="dates">Oct 10, 11</span>
-                        </div>
-                    </div>
-                    <div className="aowCards">
-                        <span className="aowTitle">PADI<br />
-                                Specialties</span>
-                        <div className="details">
-                            <span className="year">2026</span>
-                            {/* <span className="month">December</span> */}
-                            
-                            <span className="local">Equipment</span>
-                            <span className="dates">Dec. 8, 10, 15</span>
-                            <span className="local">Refresher</span>
-                            <span className="dates">Upon Request</span>
-                            <span className="local">U/W Navigation</span>
-                            <span className="dates">Class: Sep 16,<br/>Check: Sep 27</span>
-                        </div>
-                    </div>
-                    {/* <div className="aowCards">
-                        <span className="aowTitle">PADI NITROX<br/> Certification</span>
-                        <div className="details">
-                          <span className="aowOther">Available on Request at <a href="https://shop.padi.com/catalog?lang=en&irra=18723" target="_blank">padi.com</a></span>
-                        </div>
-                    </div> */}
                 </div>
             </div>
             <div className="schP">

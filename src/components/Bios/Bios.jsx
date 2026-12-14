@@ -14,7 +14,7 @@ const bios = [
 
 'After an 8 year stint flying for the Marines, he became a Padi instructor in 1996 and returned the favor and taught her in 1997.  ',
 
-'She still dives today at 86:).  Kevin continues his 30+ years of teaching, stressing “make it safe, make it fun, and in that order!” and is truly blessed to also learn from his students and fellow professionals along his long aquatic journey!'
+'Mom still dives today at 87:).  Kevin continues his 30+ years of teaching, stressing “make it safe, make it fun, and in that order!” and is truly blessed to also learn from his students and fellow professionals along his long aquatic journey!'
     ],
   },
   {
@@ -23,7 +23,7 @@ const bios = [
     copy: [
       'Freddie started diving in 2013 and became a PADI Instructor in 2020. He has been teaching at Atlantis Scuba ever since, working with divers of all levels.',
 
-'He has dived around the world, with Palau as his favorite destination, and has spent time sailing through French Polynesia and the Virgin Islands, along with diving throughout the Caribbean.',
+'He has dove around the world, with Palau as his favorite destination, and has spent time sailing through French Polynesia and the Virgin Islands, along with diving throughout the Caribbean.',
     ],
   },
   {

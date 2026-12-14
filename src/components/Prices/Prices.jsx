@@ -5,9 +5,25 @@ export default function Prices() {
     return (
         <section id="prices">
             <div className="prices-inner container">
-                <h3>Pricing</h3>
+                {/* <h3>Pricing</h3> */}
+                <h3>Winter Special!</h3>
                 <div className="price-grid">
-                    <article className="price-card">
+                     <article className="price-card">
+                        <div className="price-desc">
+                            <p className="price-value">$399</p>
+                        </div>
+                        <div className="price-copy">
+                            <p className="price-copy-title">What's Included:<br/><br/></p>
+                            
+                                <p>SSI Digital Open Water Kit.<br/><br/></p>
+                                <p>Pro Tips and Tricks.<br/><br/></p>
+                                <p>One class session and 3 separate pool sessions (3 hours each: the sweet spot!) over four days.<br/><br/></p>
+                                <p>Peak performance buoyancy sessions and dive computer theory and application explained<br/><br/></p>
+                                <p>We'd add Nitrox this but it's information overload during the 4 learning days. A better solution, a sign up special, for $50 more, add on a Nitrox course and attend the first Tuesday, 7-9pm, of any month.<br/><br/></p>
+                           
+                        </div>
+                    </article>
+                    {/* <article className="price-card">
                         <span className="price-label">Base</span>
                         <div className="price-desc">
                             <p className="price-value">$399</p>
@@ -52,7 +68,7 @@ export default function Prices() {
                             <p>Everything in Deluxe, plus Concierge Equipment Service</p>
                             <p className="price-copy-note">A fancy way of saying we move all shop gear to and from the lake for you. It's staged and ready when you arrive, just leave it disassembled on the boat bench when you're done. Sometimes it's just nice not to schlep.</p>
                         </div>
-                    </article>
+                    </article> */}
                 </div>
                 <div className='centerOther'>Local Open Water Evaluation Option: $250 if you would rather do your four "evaluative dives" locally  rather than abroad on your trip. Fee includes Tank, BCD, Regulator, Weights, and Wetsuit</div>
                 <CallTextBtns />

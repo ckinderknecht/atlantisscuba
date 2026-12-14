@@ -22,13 +22,19 @@
   .centerOther {
     text-align: center;
   }
-  .price-grid {
+  // .price-grid {
+  //   display: grid;
+  //   grid-template-columns: repeat(3, minmax(220px, 1fr));
+  //   gap: 1.5rem;
+  //   width: 100%;
+  // }
+.price-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    grid-template-columns: repeat(1, minmax(220px, 600px));
+    justify-content: center;
     gap: 1.5rem;
     width: 100%;
   }
-
   .price-card {
     background: rgba($superDarkBlue, 0.7);
     backdrop-filter: blur(6px);
@@ -44,6 +50,7 @@
         display: flex;
         flex-direction: column;
         gap: 0.75rem;
+        text-align: center;
     }
 
   }
@@ -70,7 +77,8 @@
   }
 
   .price-copy {
-    text-align: left;
+    // text-align: left;
+    text-align: center;
 
     .price-copy-title {
       font-weight: 700;

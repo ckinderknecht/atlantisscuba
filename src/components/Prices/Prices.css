@@ -21,7 +21,8 @@
 }
 #prices .price-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  grid-template-columns: repeat(1, minmax(220px, 600px));
+  justify-content: center;
   gap: 1.5rem;
   width: 100%;
 }
@@ -41,6 +42,7 @@
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  text-align: center;
 }
 #prices .price-label {
   display: inline-flex;
@@ -61,7 +63,7 @@
   font-size: 1rem;
 }
 #prices .price-copy {
-  text-align: left;
+  text-align: center;
 }
 #prices .price-copy .price-copy-title {
   font-weight: 700;

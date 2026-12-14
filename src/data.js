@@ -24,60 +24,54 @@ export const NAV_LINKS = [
 
 export const CLASSES = [
     {
-        year: 2026,
-        month: 'August',
-        classDays: '13 - 16',
-        lakeDays: '22, 23'
-    },
-    {
-        year: 2026,
-        month: 'September',
-        classDays: '17 - 20',
-        lakeDays: '26, 27'
-    },
-    {
-        year: 2026,
-        month: 'October',
-        classDays: '1 - 4',
-        lakeDays: '10, 11'
-    },
-    {
-        year: 2026,
-        month: 'November',
-        classDays: '5 - 8',
+        year: 2027,
+        month: 'January',
+        classDays: '21 - 24',
         lakeDays: 'by referral'
     },
-    {
-        year: 2026,
-        month: 'December',
-        classDays: '3 - 6',
+     {
+        year: 2027,
+        month: 'February',
+        classDays: '11 - 14',
+        lakeDays: 'by referral'
+    },
+     {
+        year: 2027,
+        month: 'March',
+        classDays: '4 - 7',
         lakeDays: 'by referral'
     }
 ];
 
 export const TRAVEL_DATES = [
     {
+        location:'Cozumel',
+        dates:'May 13 - 16',
+        price:'$599',
+        soldOut: false
+    },
+    {
         location:'BVI Sail & Dive',
-        dates:'May 24 - 31',
-        price:'$2999 + Air / ppdo',
+        dates:'May 29 - June 5',
+        price:'$3499',
+        soldOut: true
+    },
+    {
+        location:'Belize private island',
+        dates:'July 31 - August 4',
+        price:'$3499',
         soldOut: false
     },
     {
-        location:'Bora Bora Sail & Dive',
-        dates:'June 17 - 27',
-        price:'$6499 + Air / ppdo',
-        soldOut: false
+        location:'La Paz Sail and Dive',
+        dates:'November 13 - 20',
+        price:'$3599',
+        soldOut: true
     },
     {
-        location:'Cozumel Diving & Leadership',
-        dates:'Aug 7 - 10',
-        price:'$549 + Air & Ground',
-        soldOut: false
-    },
-    {
-        location:'Sea of Cortez Sail & Dive',
-        dates:'Sept 1 - 8',
-        price:'$2999 + Air / ppdo',
+        location:'Raja Ampat liveaboard',
+        dates:'November 2 - 12 2028',
+        price:'$8499',
         soldOut: false
     }
 ];
