@@ -51,7 +51,7 @@ export default function Schedule() {
             </div>
             <p className="bottomText">We DO NOT do 2 day cram sessions, take you up to the lake, sign your card and say thanks for the business, next! Our course consists of 4 days with 10-15 hours of preparation on your schedule prior to the course, one 3 hour academic review with hands on the gear, and 3 formal pool sessions in a HUGE heated indoor pool.<br/><br/>
 
-Here's what you can typically expect in our PADI open water scuba diving certification course.</p>
+Here's what you can typically expect in our Open Water scuba diving certification course.</p>
         </div>
     </section>
     )

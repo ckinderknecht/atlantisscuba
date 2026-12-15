@@ -36,7 +36,7 @@ For the Open Water portion, we're not married to a single locale….we do what i
            
             <div className="advanced">
                 <h3>Advanced Open Water</h3>
-                <p className="headlineDescription">PADI NITROX Certification, PADI Rescue, useful PADI Specialties such as Navigation, Equipment, Digital U/W Photo, Peak Performance Buoyancy, as well as PADI Divemaster.</p>
+                <p className="headlineDescription">NITROX Certification, Rescue, useful Specialties such as Navigation, Equipment, Digital U/W Photo, Peak Performance Buoyancy, as well as Divemaster.</p>
                 <div className="classContainer">
                     
                    

@@ -189,6 +189,9 @@ p {
     line-height: 1.3rem;
   }
 }
+p a {
+  color: #FF9400;
+}
 
 section:not(.notopPad):not(.aboveWater):not(.waterLine) {
   padding-top: 120px;

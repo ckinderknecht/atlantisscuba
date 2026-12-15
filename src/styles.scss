@@ -153,6 +153,9 @@ p {
          font-size: .9rem;
         line-height: 1.3rem;
     }
+    a {
+        color: $accent
+    }
 }
 
 section:not(.notopPad):not(.aboveWater):not(.waterLine) {
