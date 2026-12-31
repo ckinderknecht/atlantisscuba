@@ -1,24 +1,24 @@
 
 export const NAV_LINKS = [
     {
-      copy: 'Instructions',
-      url: '#instructions',
+        copy: 'Instruction',
+        url: '#instructions',
     },
     {
-    copy: 'Prices',
-    url: '#prices',
+        copy: 'Pricing',
+        url: '#prices',
     },
     {
-    copy: 'Classes',
-    url: '#classes',
+        copy: 'Classes',
+        url: '#classes',
     },
     {
-    copy: 'Rentals',
-    url: '#rentals',
+        copy: 'Rentals',
+        url: '#rentals',
     },
     {
-    copy: 'Travel',
-    url: '#travel',
+        copy: 'Travel',
+        url: '#travel',
     }
   ];
 
@@ -46,7 +46,7 @@ export const CLASSES = [
 export const TRAVEL_DATES = [
     {
         location:'Cozumel',
-        dates:'May 13 - 16',
+        dates:'March 14 - 17',
         price:'$599',
         soldOut: false
     },

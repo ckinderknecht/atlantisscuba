@@ -6,7 +6,7 @@ export default function Schedule() {
         <div className="container">
             <h1>Typical Schedule</h1>
             <div className="head-line centerHL"></div>
-            <p className="subHeader">Class and Pool sessions are all conducted over 4 different days giving you time to process, with SLEEP, the knowledge and skills you are receiving; this is very important! 
+            <p className="subHeader">LEARNING - Class and Pool sessions are all conducted over 4 different days giving you time to process, with SLEEP, the knowledge and skills you are receiving; this is very important! 
             </p>
             <div className="typicalSchedule">
                 <div className="weekOne">

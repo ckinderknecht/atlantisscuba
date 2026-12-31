@@ -18,12 +18,12 @@ export default function Faqs() {
               </p>
             </article>
 
-            <article className="faq-item">
+            {/* <article className="faq-item">
               <h3>How much does scuba certification cost at your DFW shop?</h3>
               <p>
                 Three packages. Base is $379: PADI eLearning, three pool sessions, and four lake certification dives. Deluxe is $499: everything in Base plus a Thursday evening session (7-10pm at the shop) covering pro tips and tricks, Peak Performance Buoyancy, and Dive Computer Introduction, with PPB continuing through pool and lake sessions. Platinum is $589: everything in Deluxe plus concierge equipment service, meaning we move all shop gear to and from the lake so you don't have to.
               </p>
-            </article>
+            </article> */}
 
             <article className="faq-item">
               <h3>How long does it take to get scuba certified near Dallas?</h3>
@@ -43,24 +43,32 @@ Is there a student discount on gear? Yes. Students receive a 10% discount on mas
             <article className="faq-item">
               <h3>What pool do you use and where is it?</h3>
               <p>
-                An indoor, heated, Olympic-sized pool in Southlake, TX. It has a 3-foot shallow end, a 5–8-foot mid-section, and a 13-foot diving well.<br/>
-What is your student-to-instructor ratio? We target 4:1 in the pool and at the lake. With younger students, especially during open water lake dives, that drops to 2:1 or 1:1 depending on conditions and the individual.
+                An indoor, heated, Olympic-sized pool in Southlake, TX. It has a 3-foot shallow end, a 5-8 foot mid-section, and a 13-foot diving well.
+
               </p>
             </article>
+
 
             <article className="faq-item">
               <h3>What certification agency do you use?</h3>
               <p>
-                PADI, the world's most widely recognized scuba certification agency, with nearly 60 years of training history. A PADI Open Water card is recognized by dive operators worldwide.
+                SSI and PADI, the world's most widely recognized scuba certification agencies, with nearly 60 years of training history. An SSI or PADI Open Water card is recognized by dive operators worldwide.
               </p>
             </article>
           </div>
 
           <div className="faq-column">
             <article className="faq-item">
-              <h3>What is PADI eLearning and is it included?</h3>
+              <h3>What is digital learning and is it included?</h3>
               <p>
-                Yes, it's included in every package, a $250 value. It's a comprehensive digital manual with embedded videos and self-paced exams you complete on your own schedule before pool sessions begin. It takes about 9 hours. The more you put into it, the better prepared you'll be in the water.
+                Yes, it's included in every package. It's a comprehensive digital manual with embedded videos and self-paced exams you complete on your own schedule before pool sessions begin. It takes about 9 hours. The more you put into it, the better prepared you'll be in the water.
+              </p>
+            </article>
+            
+            <article className="faq-item">
+              <h3>What is your student-to-instructor ratio?</h3>
+              <p>
+                We target 6:1 in the pool and 4:1 at the lake. With younger students, especially during open water lake dives, that drops to 2:1 or 1:1 depending on conditions and the individual.
               </p>
             </article>
 
@@ -71,12 +79,12 @@ What is your student-to-instructor ratio? We target 4:1 in the pool and at the l
               </p>
             </article>
 
-            <article className="faq-item">
+            {/* <article className="faq-item">
               <h3>What does the Platinum package add that Deluxe doesn't?</h3>
               <p>
                 Concierge equipment service. We transport all shop gear to and from the lake. It's staged and ready when you arrive. When you're done, leave it disassembled on the boat bench, we handle the rest.
               </p>
-            </article>
+            </article> */}
 
             <article className="faq-item">
               <h3>Do you offer private scuba lessons in DFW?</h3>

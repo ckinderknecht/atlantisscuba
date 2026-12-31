@@ -18,7 +18,7 @@ export default function Prices() {
                                 <p>SSI Digital Open Water Kit.<br/><br/></p>
                                 <p>Pro Tips and Tricks.<br/><br/></p>
                                 <p>One class session and 3 separate pool sessions (3 hours each: the sweet spot!) over four days.<br/><br/></p>
-                                <p>Peak performance buoyancy sessions and dive computer theory and application explained<br/><br/></p>
+                                <p>Peak performance buoyancy and dive computer theory explained<br/><br/></p>
                                 <p>We'd add Nitrox this but it's information overload during the 4 learning days. A better solution, a sign up special, for $50 more, add on a Nitrox course and attend the first Tuesday, 7-9pm, of any month. Additional time for additional training; not a cram it in during open water learning kind of thing.<br/><br/></p>
                            
                         </div>
